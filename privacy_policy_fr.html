@@ -29,8 +29,18 @@
 
         <div class="article">
             <h1>Politique de confidentialité</h1>
-            <p><em>Dernière mise à jour : 9 octobre 2026</em></p>
-            <p>Cette page décrit le traitement des informations lié à l’application Android AlphaPDF. Elle distingue les documents que vous ouvrez ou créez, les données techniques stockées sur l’appareil, et les services Google utilisés pour la publicité, le consentement et les achats.</p>
+            <p><em>Dernière mise à jour : 4 décembre 2026</em></p>
+            <p>Cette page décrit le traitement des informations dans AlphaPDF. Les pratiques diffèrent selon la version. La version 1.1.12 est celle actuellement distribuée au public ; la version 1.1.13 (build 18) est encore en test interne. Les sections ci-dessous distinguent leurs pratiques concernant les statistiques et les rapports de plantage. La mise à jour de l’application ne supprime pas les données déjà reçues par Google.</p>
+
+            <h2>Pratiques selon la version : statistiques et rapports de plantage</h2>
+            <h3>Version 1.1.12 — statistiques d’utilisation</h3>
+            <p>Dans la version 1.1.12, Google Analytics pour Firebase était activé au démarrage et l’application ne proposait pas de réglage intégré pour désactiver cette collecte. Les rapports de vérification disponibles indiquent que des statistiques d’utilisation ont été transmises à Google avant que l’utilisateur fasse un choix concernant les publicités ; ce choix ne désactivait pas Analytics. Les statistiques peuvent comprendre des ouvertures et sessions, les écrans consultés, la durée d’utilisation, des informations techniques sur l’application et l’appareil, ainsi que des identifiants liés à l’application ou à l’appareil. Dans la propriété Google Analytics associée, la conservation des données détaillées d’événements et d’utilisateurs est réglée à deux mois, et la réinitialisation de cette durée après une nouvelle activité est désactivée.</p>
+            <h3>Version 1.1.12 — rapports de plantage</h3>
+            <p>Firebase Crashlytics était activé automatiquement dans la version 1.1.12. Après un plantage, un rapport technique pouvait être envoyé à Google sans choix distinct préalable. Il peut inclure une trace d’erreur, des éléments sur l’état de l’application, des informations sur l’appareil, Android et la version de l’application, ainsi que des identifiants d’installation. Selon l’erreur, un message peut exceptionnellement contenir un nom ou un chemin de fichier. Le contenu des PDF n’est pas volontairement envoyé dans les rapports de plantage. Firebase indique conserver les traces de plantage et les identifiants associés pendant 90 jours avant de commencer leur suppression des systèmes actifs et de sauvegarde.</p>
+            <h3>Version 1.1.13 (build 18) — statistiques d’utilisation</h3>
+            <p>Dans la version 1.1.13, lorsque le formulaire de consentement Google UMP s’applique, Analytics est bloqué avant votre choix et n’est activé que si vous consentez à la mesure d’audience. Si vous refusez ou retirez ce consentement dans les réglages de confidentialité de l’application, celle-ci arrête la collecte Analytics et supprime les événements Analytics encore stockés sur l’appareil, y compris ceux en attente d’envoi. Cela ne supprime pas les données déjà reçues par Google. Lorsque le consentement est requis, la base juridique est votre consentement.</p>
+            <h3>Version 1.1.13 (build 18) — rapports de plantage</h3>
+            <p>L’envoi des rapports via Firebase Crashlytics est désactivé tant que vous ne l’avez pas autorisé séparément dans les réglages de confidentialité de l’application. Vous pouvez retirer ce choix dans les mêmes réglages. Si l’envoi est autorisé, les rapports peuvent contenir les informations techniques décrites ci-dessus et servent à diagnostiquer et corriger les plantages. Selon l’erreur, un message peut exceptionnellement contenir un nom ou un chemin de fichier. Firebase indique conserver les traces de plantage et les identifiants associés pendant 90 jours avant de commencer leur suppression des systèmes actifs et de sauvegarde. Dans cette version, la base juridique de l’envoi est votre consentement distinct.</p>
 
             <h2>1. Qui est responsable</h2>
             <div class="info-box">
@@ -119,7 +129,7 @@
             <ul>
                 <li><strong>Exécution du service :</strong> lecture, outils PDF, scanner, préférences, historique local, quotas et reconnaissance de l’achat Pro.</li>
                 <li><strong>Consentement :</strong> publicité et choix associés lorsque la réglementation l’exige, via le formulaire Google UMP.</li>
-                <li><strong>Intérêt légitime :</strong> sécurité de l’application, prévention des abus sur les quotas et le Pass, et maintien du fonctionnement technique.</li>
+                <li><strong>Intérêt légitime :</strong> sécurité de l’application et prévention des abus sur les quotas et le Pass. Cela ne remplace pas les choix de consentement décrits ci-dessus pour Analytics et l’envoi des rapports de plantage dans la version 1.1.13.</li>
                 <li><strong>Obligation légale :</strong> lorsque la loi impose une information, une réponse à une demande de droits, ou une autre mesure de conformité.</li>
             </ul>
 
@@ -128,6 +138,7 @@
             <ul>
                 <li><strong>Google AdMob</strong>, pour diffuser et mesurer les annonces ;</li>
                 <li><strong>Google UMP</strong>, pour le message de consentement et les choix de confidentialité publicitaire ;</li>
+                <li><strong>Firebase Analytics et Crashlytics</strong>, pour les statistiques d’utilisation et les rapports de plantage, selon les descriptions et les choix disponibles dans chaque version ;</li>
                 <li><strong>Google Play</strong>, pour distribuer l’application et gérer les achats Pro.</li>
             </ul>
             <p>Ces services ont leurs propres politiques. Des composants Google déjà présents sur l’appareil peuvent aussi intervenir pour la publicité, le consentement ou la facturation.</p>
@@ -137,13 +148,15 @@
                 <li><strong>Fichiers temporaires de l’application :</strong> le temps du traitement, puis jusqu’à leur suppression, l’effacement du cache ou la désinstallation, selon le cas.</li>
                 <li><strong>Fichiers que vous avez enregistrés ailleurs :</strong> ils restent à l’emplacement choisi jusqu’à ce que vous les supprimiez. L’application ne les retire pas en vidant son cache ou son historique.</li>
                 <li><strong>Historique et préférences locaux :</strong> jusqu’à l’effacement dans l’application, la réinitialisation ou la désinstallation.</li>
+                <li><strong>Données détaillées d’événements et d’utilisateurs Google Analytics :</strong> deux mois dans la propriété associée ; la réinitialisation après une nouvelle activité est désactivée.</li>
+                <li><strong>Rapports de plantage :</strong> Firebase indique que les traces de plantage et les identifiants associés sont conservés pendant 90 jours avant le début de leur suppression des systèmes actifs et de sauvegarde.</li>
                 <li><strong>Choix publicitaires :</strong> selon les mécanismes de Google UMP et les stockages prévus par ces outils.</li>
                 <li><strong>Achat Pro :</strong> selon la durée de l’offre Google Play et les informations techniques nécessaires pour la reconnaître.</li>
             </ul>
 
             <h2>10. Vos droits</h2>
             <p>Selon votre situation et le droit applicable, notamment le RGPD, vous pouvez disposer d’un droit d’accès, de rectification, d’effacement, de limitation, d’opposition, de portabilité, et du droit de retirer votre consentement lorsque le traitement repose sur celui-ci.</p>
-            <p>Vous pouvez modifier certains choix dans l’application, ouvrir les options de confidentialité publicitaire lorsqu’elles sont proposées, supprimer des fichiers ou l’historique local, et désinstaller l’application. Pour une demande adressée à l’éditeur, écrivez à <a href="mailto:dadamine86@gmail.com">dadamine86@gmail.com</a>. Une réponse pourra demander les éléments raisonnablement nécessaires pour vous identifier et comprendre la demande. Vous pouvez aussi saisir la CNIL.</p>
+            <p>Vous pouvez modifier les choix décrits ci-dessus dans l’application lorsque ces réglages sont disponibles, ouvrir les options de confidentialité publicitaire lorsqu’elles sont proposées, supprimer des fichiers ou l’historique local, et désinstaller l’application. Pour exercer vos droits ou demander l’effacement de données auprès de l’éditeur, écrivez à <a href="mailto:dadamine86@gmail.com">dadamine86@gmail.com</a>. Nous examinerons la demande et identifierons les données et services concernés. Les mesures possibles et leur délai dépendent des données, des outils accessibles et des obligations légales de conservation ; une demande ne garantit pas l’effacement immédiat ou intégral de toutes les données détenues par les fournisseurs. Nous pourrons demander les éléments raisonnablement nécessaires pour vous identifier et comprendre la demande. Vous pouvez aussi saisir la CNIL.</p>
             <p>Les traitements réalisés par Google en tant que responsable de ses propres services se contestent aussi auprès de Google, selon les outils qu’il met à disposition.</p>
 
             <h2>11. Âge</h2>

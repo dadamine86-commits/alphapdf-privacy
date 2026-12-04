@@ -29,8 +29,18 @@
 
         <div class="article">
             <h1>Privacy Policy</h1>
-            <p><em>Last updated: 9 October 2026</em></p>
-            <p>This page describes how information is handled in the AlphaPDF Android app. It separates the documents you open or create, technical data stored on the device, and the Google services used for advertising, consent, and purchases.</p>
+            <p><em>Last updated: 4 December 2026</em></p>
+            <p>This page describes how information is handled in AlphaPDF. Data practices differ between versions. Version 1.1.12 is the version currently available publicly; version 1.1.13 (build 18) is still in internal testing. The sections below distinguish their analytics and crash-reporting behavior. Updating the app does not erase data already received by Google.</p>
+
+            <h2>Version-specific analytics and crash-reporting practices</h2>
+            <h3>Version 1.1.12 — usage statistics</h3>
+            <p>In version 1.1.12, Google Analytics for Firebase was enabled when the app started and the app did not provide an in-app setting to disable it. Existing verification reports indicate that usage statistics were sent to Google before a user made an advertising consent choice; that advertising choice did not disable Analytics. Statistics may include app opens and sessions, screens viewed, time spent in the app, technical app and device information, and app- or device-related identifiers. In the linked Google Analytics property, retention for detailed event and user data is set to two months, and resetting this period after new activity is disabled.</p>
+            <h3>Version 1.1.12 — crash reports</h3>
+            <p>Firebase Crashlytics was enabled automatically in version 1.1.12. A technical report could be sent to Google after a crash without a separate prior choice. It may include an error stack trace, relevant app state, device, Android and app-version information, and installation identifiers. Depending on the error, a message may occasionally contain a file name or path. PDF documents are not intentionally sent as crash-report content. Firebase states that crash traces and associated identifiers are retained for 90 days before their removal from active and backup systems begins.</p>
+            <h3>Version 1.1.13 (build 18) — usage statistics</h3>
+            <p>In version 1.1.13, where the Google UMP consent form applies, Analytics is blocked before your choice and is enabled only if you consent to audience measurement. If you refuse or withdraw that consent in the app’s privacy settings, the app stops Analytics collection and deletes Analytics events still stored on the device, including pending events. This does not delete data already received by Google. Where consent is required, the legal basis is your consent.</p>
+            <h3>Version 1.1.13 (build 18) — crash reports</h3>
+            <p>Sending crash reports through Firebase Crashlytics is disabled until you separately enable it in the app’s privacy settings. You can withdraw that choice there. If enabled, reports may contain the technical information described above and are used to diagnose and fix crashes. Depending on an error, a message may occasionally contain a file name or path. Firebase states that crash traces and associated identifiers are retained for 90 days before their removal from active and backup systems begins. The legal basis for sending reports in this version is your separate consent.</p>
 
             <h2>1. Who is responsible</h2>
             <div class="info-box">
@@ -119,7 +129,7 @@
             <ul>
                 <li><strong>Performance of the service:</strong> reading, PDF tools, scanning, preferences, local history, quotas, and recognition of the Pro purchase.</li>
                 <li><strong>Consent:</strong> advertising and related choices where the law requires it, through the Google UMP form.</li>
-                <li><strong>Legitimate interests:</strong> app security, preventing abuse of quotas and the Pass, and keeping the app working.</li>
+                <li><strong>Legitimate interests:</strong> app security and preventing abuse of quotas and the Pass. This does not replace the consent choices described above for Analytics and crash-report transmission in version 1.1.13.</li>
                 <li><strong>Legal obligation:</strong> where the law requires a notice, a response to a rights request, or another compliance step.</li>
             </ul>
 
@@ -128,6 +138,7 @@
             <ul>
                 <li><strong>Google AdMob</strong>, to deliver and measure ads;</li>
                 <li><strong>Google UMP</strong>, for the consent message and advertising privacy choices;</li>
+                <li><strong>Firebase Analytics and Crashlytics</strong>, for usage statistics and crash reports, as described above and subject to the choices available in each app version;</li>
                 <li><strong>Google Play</strong>, to distribute the app and handle Pro purchases.</li>
             </ul>
             <p>Those services have their own policies. Google components already on the device may also be involved in advertising, consent, or billing.</p>
@@ -137,13 +148,15 @@
                 <li><strong>Temporary app files:</strong> for the duration of the task, then until they are deleted, the cache is cleared, or the app is uninstalled, as applicable.</li>
                 <li><strong>Files you saved elsewhere:</strong> they remain in the location you chose until you delete them. The app does not remove them by clearing its cache or history.</li>
                 <li><strong>Local history and preferences:</strong> until you clear them in the app, reset them, or uninstall the app.</li>
+                <li><strong>Google Analytics detailed event and user data:</strong> two months in the linked property; resetting this period after new activity is disabled.</li>
+                <li><strong>Crash reports:</strong> Firebase states that crash traces and associated identifiers are retained for 90 days before their removal from active and backup systems begins.</li>
                 <li><strong>Advertising choices:</strong> according to Google UMP and the storage those tools use.</li>
                 <li><strong>Pro purchase:</strong> for the duration of the Google Play offer and for as long as the technical information needed to recognize it is required.</li>
             </ul>
 
             <h2>10. Your rights</h2>
             <p>Depending on your situation and applicable law, including the GDPR, you may have the right to access, rectify, erase, restrict, or object to processing, the right to data portability, and the right to withdraw consent where processing is based on consent.</p>
-            <p>You can change some choices in the app, open advertising privacy options when they are offered, delete files or local history, and uninstall the app. To send a request to the publisher, email <a href="mailto:dadamine86@gmail.com">dadamine86@gmail.com</a>. A reply may ask for the information reasonably needed to identify you and understand the request. You may also contact the French data protection authority (CNIL).</p>
+            <p>You can change the choices described above in the app where those controls are available, open advertising privacy options when they are offered, delete files or local history, and uninstall the app. To exercise your rights or request deletion from the publisher, email <a href="mailto:dadamine86@gmail.com">dadamine86@gmail.com</a>. We will review the request and identify the relevant data and services. The measures and timing depend on the data, the tools available to us and any legal retention obligations; a request does not guarantee immediate or complete deletion of all data held by service providers. We may ask for information reasonably needed to identify you and understand the request. You may also contact the French data protection authority (CNIL).</p>
             <p>Processing carried out by Google as controller of its own services can also be raised with Google, through the tools Google provides.</p>
 
             <h2>11. Age</h2>
